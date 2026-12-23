@@ -1,48 +1,37 @@
 # Cybersecurity Portfolio
 
-Welcome to my cybersecurity portfolio. I am an aspiring cybersecurity professional documenting my learning journey through hands-on labs, guided exercises, and an academic vulnerability assessment project.
+Welcome to my cybersecurity portfolio. I am an aspiring cybersecurity professional documenting my learning journey through guided labs, practical exercises, and an academic capstone project.
 
-My current focus is web application security, vulnerability assessment, security testing tools, and understanding how to identify and communicate security risks responsibly.
+This repository demonstrates my developing understanding of web application security, vulnerability assessment, security tools, documentation, and responsible testing.
 
 ## Projects
 
 ### 1. OWASP Juice Shop Vulnerability Assessment
-**Type:** ProTech Rise Academy capstone project  
-**Environment:** Local OWASP Juice Shop application  
-**Tools:** Nmap, OWASP ZAP, web browser developer tools
+**Type:** ProTech Rise Academy capstone  
+**Environment:** OWASP Juice Shop running locally on Kali Linux  
+**Tools:** Nmap and OWASP ZAP
 
-A scoped vulnerability assessment of a locally hosted OWASP Juice Shop application. The project involved service discovery, automated scanning, review of scanner alerts, manual checks, and preparation of a VAPT report.
+A scoped, verification-level assessment of a deliberately vulnerable web application. The project documents the assessment approach, selected observations, verification status, limitations, and recommendations.
 
-[View project](projects/owasp-juice-shop-vulnerability-assessment/README.md)
+[View project documentation](projects/owasp-juice-shop-vulnerability-assessment/README.md)
 
 ### 2. DVWA Web Application Security Labs
-**Type:** Guided training and practical lab exercises  
-**Environment:** Local Damn Vulnerable Web Application (DVWA) on Kali Linux  
-**Tools:** Burp Suite, OWASP ZAP, Firefox
+**Type:** Guided hands-on training  
+**Environment:** Damn Vulnerable Web Application (DVWA) running locally  
+**Tools:** Burp Suite and OWASP ZAP
 
-Guided exercises covering common web application vulnerabilities in a deliberately vulnerable training environment. These activities were for learning and practice, not professional or client penetration testing.
+Guided exercises exploring common web application vulnerabilities in a deliberately vulnerable local lab. This is training practice, not a client engagement or professional penetration test.
 
-[View project](projects/dvwa-web-application-security-labs/README.md)
+[View project documentation](projects/dvwa-web-application-security-labs/README.md)
 
-## Skills and Tools Practised
+## Learning approach
 
-- Web application security fundamentals
-- Vulnerability scanning and alert review
-- Manual request and response inspection
-- Basic service and version discovery with Nmap
-- OWASP ZAP and Burp Suite
-- Understanding common web vulnerabilities
-- Writing clear findings and remediation recommendations
-
-## My Learning Approach
-
-I believe in learning by doing, documenting what I test, and being honest about what the evidence proves. I distinguish between automated scanner alerts and findings that I have manually verified.
-
-This portfolio will grow as I complete more labs and develop my cybersecurity skills.
+- Practise only in authorised, controlled environments.
+- Understand test inputs, tools, and settings before using them.
+- Verify observations where possible and distinguish confirmed results from scanner-generated alerts.
+- Document limitations and avoid overstating what a test proves.
+- Continue improving this portfolio as I complete more training and practical projects.
 
 ## Disclaimer
 
-All practical activities documented here were performed in authorised, intentionally vulnerable, or locally controlled training environments. No third-party systems were tested without permission.
-
----
-**Portfolio owner:** Ugwunna
+All activities documented here were performed for educational purposes in controlled environments. No unauthorised systems were targeted. Findings and conclusions are limited to the evidence and testing described in each project.
