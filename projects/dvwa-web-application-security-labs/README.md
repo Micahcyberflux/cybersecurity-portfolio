@@ -25,7 +25,7 @@ These addresses refer to the local lab configuration used during practice.
 
 ## Topics Practised
 
-- Brute Force
+- Brute Force (medium and high security levels)
 - SQL Injection
 - Blind SQL Injection
 - Reflected Cross-Site Scripting (XSS)
